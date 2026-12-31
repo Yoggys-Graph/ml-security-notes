@@ -1,6 +1,6 @@
 # Anomaly Detection for Intrusion Detection
 
-Author(s) (Year), *Full Paper Title*, Journal or Conference. [Link](paper-url)
+Xu and Liu. (). *Robust Anomaly Detection in Network Traffic: Evaluating Machine Learning Models on CICIDS2017*. Journal or Conference. [Link](https://arxiv.org/abs/2506.19877)
 
 ## Part 1
 
