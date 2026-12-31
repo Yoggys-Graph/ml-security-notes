@@ -1,6 +1,6 @@
 # Adversarial Machine Learning Attacks Against Intrusion Detection Systems
 
-Alotaibi and Rassam (2023), *Adversarial Machine Learning Attacks against Intrusion Detection Systems: A Survey on Strategies and Defense*, Future Internet.
+Alotaibi and Rassam (2023), *Adversarial Machine Learning Attacks against Intrusion Detection Systems: A Survey on Strategies and Defense*, Future Internet. [link](https://www.mdpi.com/1999-5903/15/2/62)
 
 ## Part 1
 
