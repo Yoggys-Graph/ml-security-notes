@@ -1,5 +1,7 @@
 # Anomaly Detection for Intrusion Detection
 
+## Part 1
+
 (1). The two scenarios were known attacks, and unknown (unseen) attacks purposely held out from training.
 
 (2). MLP and CNN are supervised models. They learn from benign and known malicious examples, giving them strong performance on familiar attack patterns but weak recall on many unseen attacks.
