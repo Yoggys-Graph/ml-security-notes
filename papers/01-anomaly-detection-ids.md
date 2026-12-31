@@ -1,6 +1,6 @@
 # Anomaly Detection for Intrusion Detection
 
-Xu and Liu. (). *Robust Anomaly Detection in Network Traffic: Evaluating Machine Learning Models on CICIDS2017*. Journal or Conference. [Link](https://arxiv.org/abs/2506.19877)
+Xu and Liu. (2025). *Robust Anomaly Detection in Network Traffic: Evaluating Machine Learning Models on CICIDS2017*. Journal or Conference. [Link](https://arxiv.org/abs/2506.19877)
 
 ## Part 1
 
